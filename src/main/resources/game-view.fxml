@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="org.example.wordleclone.view.GameView">
+
+    <VBox spacing="12" alignment="CENTER">
+        <!-- Guess grid -->
+        <GridPane fx:id="grid" hgap="6" vgap="6" alignment="CENTER"/>
+
+        <!-- On-screen keyboard -->
+        <GridPane fx:id="keyboard" hgap="4" vgap="4" alignment="CENTER"/>
+
+        <!-- Actions + status -->
+        <HBox spacing="8" alignment="CENTER">
+            <Button text="New Game" onAction="#onNewGame"/>
+            <Label fx:id="statusLabel"/>
+        </HBox>
+    </VBox>
+</StackPane>
